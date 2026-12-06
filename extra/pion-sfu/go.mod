@@ -8,10 +8,12 @@ require (
 	github.com/pion/webrtc/v4 v4.2.8
 )
 
+require github.com/pion/transport/v5 v5.0.0 // indirect
+
 require (
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/pion/datachannel v1.6.0 // indirect
-	github.com/pion/dtls/v3 v3.1.2 // indirect
+	github.com/pion/dtls/v3 v3.1.14 // indirect
 	github.com/pion/interceptor v0.1.44
 	github.com/pion/logging v0.2.4
 	github.com/pion/mdns/v2 v2.1.0 // indirect
