@@ -20,4 +20,5 @@
     { "id": "happycord.opuadm.com", "name": "Happycord", "url": "https://happycord.opuadm.com", "source_url": "https://github.com/opuadm/happycord" },
     { "id": "whycord.nostro.lol", "name": "whycord", "url": "https://whycord.nostro.lol", "source_url": "https://github.com/meowcorded/meowcord" },
     {"id": "spacebar.kelpish.zip", "name": "KelpCord", "url": "https://spacebar.kelpish.zip", "source_url": "https://github.com/meowcorded/meowcord" }
+    {"id": "ywcord.therecroommoviebackintime.workers.dev", "name": "YWcord", "description": "", "url": "https://ywcord.therecroommoviebackintime.workers.dev", "source_url": "https://github.com/meowcorded/meowcord", "registration": "open" }
 ]
